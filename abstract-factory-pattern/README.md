@@ -1,0 +1,5 @@
+StarbucksShop.java and CostaShop.java each implement two factory methods, not one. That's the actual distinguishing feature of Abstract Factory: it's a factory that produces a family of related products (Coffee and Tea) and guarantees they're consistent with each other (Starbucks Coffee always pairs with Starbucks Tea, never Costa Tea).
+
+Simple Factory (NotificationFactory.java): one factory object/method, if-else branching, creates one product type.
+Factory Method: one abstract createCoffee() method, subclasses override it to create one product — this is what your StarbucksLatte/CostaLatte example actually illustrates.
+Abstract Factory: a factory interface with multiple creation methods (createCoffee() + createTea()), where each concrete factory (StarbucksShop/CostaShop) is itself built from Factory Methods internally — but the point is the whole family stays consistent.
