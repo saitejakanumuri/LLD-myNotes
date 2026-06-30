@@ -1,0 +1,4 @@
+interface Coffee {
+    void prepare();
+
+}
